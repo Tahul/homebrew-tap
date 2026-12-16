@@ -2,28 +2,28 @@
 class Zidane < Formula
   desc "Coding agent for the terminal"
   homepage "https://zidane.si"
-  version "10.0.6"
+  version "10.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://zidane.si/dl/v10.0.6/zidane-v10.0.6-darwin-arm64.tar.gz"
-      sha256 "09b0da02064f4f4e538309c009bec57bb7e0202ae3df1f1afbbaf10cb31df47f"
+      url "https://zidane.si/dl/v10.2.0/zidane-v10.2.0-darwin-arm64.tar.gz"
+      sha256 "76bb033b1c8bdf5c793335ad5870f2e489002358d380d460b8cab18a489c46d7"
     end
     on_intel do
-      url "https://zidane.si/dl/v10.0.6/zidane-v10.0.6-darwin-x64.tar.gz"
-      sha256 "621f5348f0a2fb2707180ba3b9d5f100069c40bd8aea90a2cbc6c1e001d18a4b"
+      url "https://zidane.si/dl/v10.2.0/zidane-v10.2.0-darwin-x64.tar.gz"
+      sha256 "133ab8f47e707db29800eefc9e4f83afccafb2bc3ca6667d727e98e6d989eb66"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://zidane.si/dl/v10.0.6/zidane-v10.0.6-linux-arm64.tar.gz"
-      sha256 "d5b6dd6705d322b1b2de065df3501401fd9b10f44d6794e43ad250861cc4ca63"
+      url "https://zidane.si/dl/v10.2.0/zidane-v10.2.0-linux-arm64.tar.gz"
+      sha256 "a7c2eacc5989b2eb400c887f8b5dcde7580f0dc608181b1b47ab540c1213ce9e"
     end
     on_intel do
-      url "https://zidane.si/dl/v10.0.6/zidane-v10.0.6-linux-x64.tar.gz"
-      sha256 "ca73bd4918c1c0b9cad6d669d5aaafb8302cfcc564944bae13288aad8eebf3de"
+      url "https://zidane.si/dl/v10.2.0/zidane-v10.2.0-linux-x64.tar.gz"
+      sha256 "5638b8ff850e8dfbccc0ff2f67f4eabcd3487bdf2eb888a6b8f5685895b315e1"
     end
   end
 
